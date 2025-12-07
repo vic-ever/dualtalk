@@ -1,0 +1,21 @@
+# 数据集
+data/
+result_*/
+*.npy
+*.npz
+*.pt
+*.pth
+
+# 缓存
+__pycache__/
+*.pyc
+.cache/
+
+# 日志
+*.log
+log/
+logs/
+
+# 其他
+.DS_Store
+*.swp
